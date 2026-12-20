@@ -1,5 +1,7 @@
 # Aplicaciones docentes de estructuras
 
+**🌐 Página web: [pepe-vazquez.github.io/apps](https://pepe-vazquez.github.io/apps/)**
+
 Aplicaciones web para aprender a resolver estructuras isostáticas planas, preparadas para **Fundamentos Físicos para la Arquitectura 1** (ETSA, Universidade da Coruña). Son docentes, abiertas y gratuitas, funcionan en el navegador sin instalar nada y se irán actualizando. Pulsa una imagen para abrir la aplicación.
 
 <table>
@@ -22,7 +24,7 @@ Aplicaciones web para aprender a resolver estructuras isostáticas planas, prepa
 </tr>
 </table>
 
-<sub>Grupo de innovación educativa <i>Diseño de Estructuras Arquitectónicas</i>, ETSA, Universidade da Coruña. Los resultados deben revisarse con la documentación de la asignatura.</sub>
+<sub>Grupo de innovación educativa <i>Diseño de Estructuras Arquitectónicas</i>, ETSA, Universidade da Coruña. Los resultados deben revisarse con la documentación de la asignatura. © 2026 Pepe Vázquez-Rodríguez · [Fab Academy](https://fabacademy.org/2025/labs/aindustriosa/students/pepe-vazquez/) · Licencia MIT.</sub>
 
 <!--
 Para añadir una aplicación: copia un bloque <td>…</td> completo, cambia el enlace, la imagen (en img/, 1774 × 845 px) y los textos.

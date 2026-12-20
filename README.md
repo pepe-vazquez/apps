@@ -22,7 +22,7 @@ Aplicaciones web para aprender a resolver estructuras isostáticas planas, prepa
 </tr>
 </table>
 
-<sub>Grupo de innovación educativa <i>Diseño de Estructuras Arquitectónicas</i>, ETSA, Universidade da Coruña. Los resultados deben revisarse con la documentación de la asignatura. Licencia MIT.</sub>
+<sub>Grupo de innovación educativa <i>Diseño de Estructuras Arquitectónicas</i>, ETSA, Universidade da Coruña. Los resultados deben revisarse con la documentación de la asignatura.</sub>
 
 <!--
 Para añadir una aplicación: copia un bloque <td>…</td> completo, cambia el enlace, la imagen (en img/, 1774 × 845 px) y los textos.

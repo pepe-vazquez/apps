@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aplicaciones docentes de estructuras</title>
 <meta name="description" content="Aplicaciones web docentes, abiertas y gratuitas para aprender a resolver estructuras isostáticas planas: estructuras articuladas, estructuras rígidas y momentos de inercia.">
+<link rel="icon" type="image/png" sizes="16x16" href="./img/icons/favicon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="./img/icons/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./img/icons/apple-touch-icon.png">
+<link rel="manifest" href="./manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -36,7 +40,7 @@ button,select,input,textarea{font:inherit;color:inherit}
 .card img{display:block;width:100%;height:auto;aspect-ratio:1774/845;background:#fff;border-bottom:1px solid var(--line)}
 .card .bd{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
 .card .nm{font-size:13px;color:var(--p)}
-.card h2{font-size:20px;margin:0}
+.card h2{font-size:20px;margin:0;display:flex;align-items:center;gap:10px}.card h2 img.ic{width:36px;height:36px;aspect-ratio:auto;border:0;border-radius:8px;flex:none}
 .card p{margin:0;color:var(--mut);font-size:15px}
 .card .go{margin-top:auto;padding-top:8px;font-weight:500;color:var(--p)}
 </style>
@@ -50,30 +54,30 @@ button,select,input,textarea{font:inherit;color:inherit}
 
 <header class="band hd" style="padding-bottom:8px"><div class="wrap">
 <div><h1>Aplicaciones docentes de estructuras.</h1>
-<p class="sub">Aplicaciones web para aprender a resolver estructuras isostáticas planas: un tutor disponible las 24 horas del día, los 365 días del año, para plantear un ejercicio, seguir la resolución paso a paso y comprobar lo resuelto a mano.</p></div>
+<p class="sub">Aplicaciones web para aprender a resolver estructuras isostáticas planas: un tutor disponible las 24 horas del día, salvo en los periodos de evaluación, los 365 días del año,  para plantear un ejercicio, seguir la resolución paso a paso y comprobar lo resuelto a mano.</p></div>
 </div></header>
 
 <main class="band" style="padding-top:12px"><div class="wrap">
 <div class="apps">
-<!-- Para añadir una aplicación: copia un bloque <a class="card">…</a> completo y cambia el enlace, la imagen (en img/, 1774 × 845 px), el número y los textos. -->
+<!-- Para añadir una aplicación: copia un bloque <a class="card">…</a> completo y cambia el enlace, la imagen (en img/, 1774 × 845 px), el icono (en img/apps/, 192 × 192 px), el número y los textos. -->
 
 <a class="card" href="https://pepe-vazquez.github.io/estructuras-articuladas-isostaticas/">
 <img src="img/estructuras-articuladas.jpg" width="1774" height="845" alt="Captura de la aplicación de estructuras articuladas: celosía, método de los nudos y polígono de fuerzas" loading="lazy">
-<div class="bd"><span class="nm num">01</span><h2>Estructuras articuladas</h2>
+<div class="bd"><span class="nm num">01</span><h2><img class="ic" src="img/apps/estructuras-articuladas-isostaticas.png" width="36" height="36" alt="">Estructuras articuladas</h2>
 <p>Reacciones, método de los nudos con el polígono de fuerzas y método de las secciones.</p>
 <span class="go">Abrir la aplicación →</span></div>
 </a>
 
 <a class="card" href="https://pepe-vazquez.github.io/diagramas-esfuerzos-isostaticas/">
 <img src="img/estructuras-rigidas.png" width="1774" height="845" alt="Captura de la aplicación de estructuras rígidas: pórtico triarticulado y diagramas de axiles, cortantes y flectores" loading="lazy">
-<div class="bd"><span class="nm num">02</span><h2>Estructuras rígidas: vigas y pórticos</h2>
+<div class="bd"><span class="nm num">02</span><h2><img class="ic" src="img/apps/diagramas-esfuerzos-isostaticas.png" width="36" height="36" alt="">Vigas, pórticos y estructuras compuestas</h2>
 <p>Reacciones paso a paso, leyes de esfuerzos por tramos y diagramas de N, V y Mf.</p>
 <span class="go">Abrir la aplicación →</span></div>
 </a>
 
 <a class="card" href="https://pepe-vazquez.github.io/ejes-principales-inercia/">
 <img src="img/momentos-inercia.png" width="1774" height="845" alt="Captura de la aplicación de momentos de inercia: sección en L, ejes principales y círculo de Mohr" loading="lazy">
-<div class="bd"><span class="nm num">03</span><h2>Momentos de inercia</h2>
+<div class="bd"><span class="nm num">03</span><h2><img class="ic" src="img/apps/ejes-principales-inercia.png" width="36" height="36" alt="">Momentos de inercia</h2>
 <p>Centro de gravedad, momentos y producto de inercia, ejes principales y círculo de Mohr.</p>
 <span class="go">Abrir la aplicación →</span></div>
 </a>

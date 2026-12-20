@@ -1,32 +1,33 @@
-# Aplicaciones docentes de estructuras.
+# <img src="img/icons/icon-192.png" width="40" height="40" alt="" align="absmiddle"> Aplicaciones docentes de estructuras
 
-**🌐 Página web: [pepe-vazquez.github.io/apps](https://pepe-vazquez.github.io/apps/)**
+**🌐 Página web:** [**pepe-vazquez.github.io/apps**](https://pepe-vazquez.github.io/apps/)
 
-Aplicaciones web para aprender a resolver estructuras isostáticas planas, preparadas para **Fundamentos Físicos para la Arquitectura 1** (ETSA, Universidade da Coruña). Son docentes, abiertas y gratuitas, funcionan en el navegador, no necesitan instalación y se irán actualizando periodicamente. Pulsa una imagen para abrir la aplicación.
+Aplicaciones web para aprender a resolver estructuras isostáticas planas, preparadas para **Fundamentos Físicos para la Arquitectura 1** (ETSA, Universidade da Coruña). Son aplicaciones de carácter marcadamente docente, abiertas y gratuitas, funcionan en el navegador sin necesidad de instalación y se irán actualizando de forma periódica. Pulsa una imagen para abrir la aplicación.
 
 <table>
 <tr>
 <td width="33%" valign="top">
 <a href="https://pepe-vazquez.github.io/estructuras-articuladas-isostaticas/"><img src="img/estructuras-articuladas.jpg" alt="Estructuras articuladas"></a><br>
-<b>1. Estructuras articuladas</b><br>
+<img src="img/apps/estructuras-articuladas-isostaticas.png" width="22" height="22" alt="" align="absmiddle"> <b>1. Estructuras articuladas</b><br>
 <sub>Reacciones, método de los nudos y método de las secciones.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://pepe-vazquez.github.io/diagramas-esfuerzos-isostaticas/"><img src="img/estructuras-rigidas.png" alt="Estructuras rígidas: vigas y pórticos"></a><br>
-<b>2. Estructuras rígidas: vigas y pórticos</b><br>
+<img src="img/apps/diagramas-esfuerzos-isostaticas.png" width="22" height="22" alt="" align="absmiddle"> <b>2. Estructuras rígidas: vigas y pórticos</b><br>
 <sub>Reacciones, leyes de esfuerzos y diagramas de N, V y Mf.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://pepe-vazquez.github.io/ejes-principales-inercia/"><img src="img/momentos-inercia.png" alt="Momentos de inercia"></a><br>
-<b>3. Momentos de inercia</b><br>
+<img src="img/apps/ejes-principales-inercia.png" width="22" height="22" alt="" align="absmiddle"> <b>3. Momentos de inercia</b><br>
 <sub>Centro de gravedad, ejes principales y círculo de Mohr.</sub>
 </td>
 </tr>
 </table>
 
-<sub>Grupo de innovación educativa <i>Diseño de Estructuras Arquitectónicas</i>, ETSA, Universidade da Coruña. Los resultados deben revisarse con la documentación de la asignatura. © 2026 Pepe Vázquez-Rodríguez · [Fab Academy](https://fabacademy.org/2025/labs/aindustriosa/students/pepe-vazquez/) · Licencia MIT.</sub>
+<sub>Grupo de innovación educativa *Diseño de Estructuras Arquitectónicas*, ETSA, Universidade da Coruña. Los resultados deben revisarse con la documentación de la asignatura. © 2026 Pepe Vázquez-Rodríguez · [Fab Academy](https://fabacademy.org/2025/labs/aindustriosa/students/pepe-vazquez/) · Licencia MIT.</sub>
 
 <!--
-Para añadir una aplicación: copia un bloque <td>…</td> completo, cambia el enlace, la imagen (en img/, 1774 × 845 px) y los textos.
+Para añadir una aplicación: copia un bloque <td>…</td> completo, cambia el enlace, la imagen (en img/, 1774 × 845 px), el icono (en img/apps/) y los textos.
 Cada tres aplicaciones, abre una fila nueva con <tr> … </tr>.
--->
+
+

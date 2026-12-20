@@ -12,8 +12,8 @@ Aplicaciones web para aprender a resolver estructuras isostáticas planas, prepa
 <sub>Reacciones, método de los nudos y método de las secciones.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://pepe-vazquez.github.io/diagramas-esfuerzos-isostaticas/"><img src="img/estructuras-rigidas.png" alt="Estructuras rígidas: vigas y pórticos"></a><br>
-<img src="img/apps/diagramas-esfuerzos-isostaticas.png" width="22" height="22" alt="" align="absmiddle"> <b>2. Estructuras rígidas: vigas y pórticos</b><br>
+<a href="https://pepe-vazquez.github.io/diagramas-esfuerzos-isostaticas/"><img src="img/estructuras-rigidas.png" alt="Vigas, pórticos y estructuras compuestas"></a><br>
+<img src="img/apps/diagramas-esfuerzos-isostaticas.png" width="22" height="22" alt="" align="absmiddle"> <b>2. Vigas, pórticos y estructuras compuestas</b><br>
 <sub>Reacciones, leyes de esfuerzos y diagramas de N, V y Mf.</sub>
 </td>
 <td width="33%" valign="top">

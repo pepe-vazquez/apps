@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aplicaciones docentes de estructuras</title>
+<meta name="description" content="Aplicaciones web docentes, abiertas y gratuitas para aprender a resolver estructuras isostáticas planas. ETSA, Universidade da Coruña.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--panel:light-dark(#f4f5f7,#1b1e22);--ink:light-dark(#16191d,#e9ebee);--mut:light-dark(#5b626b,#a0a7b0);--line:light-dark(#d9dde2,#30353b);--p:light-dark(#5a4fc4,#a99ff5)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Archivo,system-ui,sans-serif;font-size:16px;line-height:1.5}
+.wrap{max-width:1360px;margin:0 auto;padding:0 24px}
+.top{border-bottom:1px solid var(--line);padding:14px 0;font-size:14px;color:var(--ink)}
+h1{font-size:clamp(28px,4vw,46px);font-weight:700;letter-spacing:-.01em;line-height:1.1;margin:32px 0 10px}
+.lead{color:var(--mut);max-width:95ch;margin:0 0 26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:20px;margin-bottom:32px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:14px;overflow:hidden;color:inherit;text-decoration:none;background:var(--bg);transition:border-color .15s,box-shadow .15s,transform .15s}
+.card:hover,.card:focus-visible{border-color:var(--p);box-shadow:0 6px 22px rgb(0 0 0 / .08);transform:translateY(-2px);outline:none}
+.card img{display:block;width:100%;aspect-ratio:1774/845;object-fit:cover;background:#fff;border-bottom:1px solid var(--line)}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.n{font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--p)}
+.card h2{font-size:19px;font-weight:700;margin:0}
+.card p{margin:0;color:var(--mut);font-size:15px}
+.go{margin-top:auto;padding-top:8px;font-weight:500;color:var(--p)}
+footer{border-top:1px solid var(--line);padding:16px 0 28px;color:var(--mut);font-size:13px}
+footer a{color:inherit}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap">Grupo de innovación educativa: Diseño de Estructuras Arquitectónicas. Escuela Técnica Superior de Arquitectura. Universidade da Coruña.</div></div>
+<main class="wrap">
+<h1>Aplicaciones docentes de estructuras.</h1>
+<p class="lead">Aplicaciones web para aprender a resolver estructuras isostáticas planas, preparadas para la materia Fundamentos Físicos para la Arquitectura 1. Son docentes, abiertas y gratuitas: un tutor disponible las 24 horas del día para plantear un ejercicio, seguir la resolución paso a paso y comprobar lo hecho a mano. Funcionan en el navegador, sin instalar nada, y se irán actualizando.</p>
+
+<div class="grid">
+<!-- Para añadir una aplicación: copia un bloque <a class="card">…</a> completo y cambia el enlace, la imagen (en img/, 1774 × 845 px) y los textos. -->
+
+<a class="card" href="https://pepe-vazquez.github.io/estructuras-articuladas-isostaticas/">
+<img src="img/estructuras-articuladas.jpg" alt="Captura de la aplicación de estructuras articuladas: celosía, método de los nudos y polígono de fuerzas" loading="lazy">
+<div class="body"><span class="n">01</span><h2>Estructuras articuladas</h2>
+<p>Reacciones, método de los nudos con el polígono de fuerzas y método de las secciones.</p>
+<span class="go">Abrir la aplicación →</span></div>
+</a>
+
+<a class="card" href="https://pepe-vazquez.github.io/diagramas-esfuerzos-isostaticas/">
+<img src="img/estructuras-rigidas.png" alt="Captura de la aplicación de estructuras rígidas: pórtico triarticulado y diagramas de axiles, cortantes y flectores" loading="lazy">
+<div class="body"><span class="n">02</span><h2>Estructuras rígidas: vigas y pórticos</h2>
+<p>Reacciones paso a paso, leyes de esfuerzos por tramos y diagramas de N, V y Mf.</p>
+<span class="go">Abrir la aplicación →</span></div>
+</a>
+
+<a class="card" href="https://pepe-vazquez.github.io/ejes-principales-inercia/">
+<img src="img/momentos-inercia.png" alt="Captura de la aplicación de momentos de inercia: sección en L, ejes principales y círculo de Mohr" loading="lazy">
+<div class="body"><span class="n">03</span><h2>Momentos de inercia</h2>
+<p>Centro de gravedad, momentos y producto de inercia, ejes principales y círculo de Mohr.</p>
+<span class="go">Abrir la aplicación →</span></div>
+</a>
+
+</div>
+</main>
+<footer><div class="wrap">Los resultados que aparecen en pantalla deben revisarse con la documentación compartida por el profesor. Código abierto con licencia MIT.</div></footer>
+</body>
+</html>

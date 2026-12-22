@@ -1,3 +1,5 @@
+**Castellano** · [Galego](README.gl.md) · [English](README.en.md)
+
 # <img src="img/icons/icon-192.png" width="40" height="40" alt="" align="absmiddle"> Aplicaciones docentes de estructuras
 
 **🌐 Página web:** [**pepe-vazquez.github.io/apps**](https://pepe-vazquez.github.io/apps/)

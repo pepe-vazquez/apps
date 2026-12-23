@@ -41,6 +41,7 @@ button,select,input,textarea{font:inherit;color:inherit}
 .lsw button[aria-pressed=true]{background:var(--p);color:var(--bg)}
 .lsw button:focus-visible{outline:2px solid var(--p);outline-offset:-2px}
 .apps{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));gap:20px}
+.apps.eq{grid-template-columns:repeat(var(--cols),minmax(0,1fr))}
 .card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;overflow:hidden;color:inherit;text-decoration:none;background:var(--bg);transition:border-color .15s,box-shadow .15s,transform .15s}
 .card:hover{border-color:var(--p);box-shadow:0 6px 22px rgb(0 0 0 / .08);transform:translateY(-2px)}
 .card img{display:block;width:100%;height:auto;aspect-ratio:1774/845;background:#fff;border-bottom:1px solid var(--line)}
@@ -227,6 +228,15 @@ const w=document.getElementById('lsw');if(w){w.setAttribute('aria-label',_t('lan
 function setLang(l){if(!I18N[l]||l===LANG)return;LANG=l;try{localStorage.setItem(LANG_KEY,l)}catch(_){}applyI18n();if(window.__paintTheme)window.__paintTheme()}
 (()=>{const w=document.getElementById('lsw');if(!w)return;Object.keys(I18N).forEach(l=>{const b=document.createElement('button');b.type='button';b.dataset.lang=l;b.lang=I18N[l]._html;b.textContent=l.toUpperCase();b.title=I18N[l]._name;b.addEventListener('click',()=>setLang(l));w.appendChild(b)});applyI18n()})();
 
+/* ---------- Fichas en filas equilibradas ----------
+   Con el ancho disponible caben como mucho «max» fichas por fila (mínimo 400 px cada una).
+   Se usan las filas justas y se reparten las fichas por igual: 4 → 2 + 2, 5 → 3 + 2, 6 → 3 + 3, 7 → 3 + 2 + 2…
+   Sin JavaScript, la rejilla se ajusta sola al ancho como antes. */
+(()=>{const g=document.querySelector('.apps');if(!g)return;const MIN=400,GAP=20;
+const fit=()=>{const n=g.querySelectorAll(':scope > .card').length,w=g.clientWidth;
+const max=Math.max(1,Math.floor((w+GAP)/(MIN+GAP)));const rows=Math.ceil(n/max),c=Math.max(1,Math.ceil(n/rows));
+g.style.setProperty('--cols',c);g.classList.add('eq')};
+fit();try{new ResizeObserver(fit).observe(g)}catch(_){addEventListener('resize',fit)}})();
 /* ---------- Modo claro / oscuro ---------- */
 (()=>{const root=document.documentElement,b=document.getElementById('thm');if(!b)return;
 const sun='<path d="M12 4V2M12 22v-2M4 12H2M22 12h-2M5.6 5.6 4.2 4.2M19.8 19.8l-1.4-1.4M5.6 18.4l-1.4 1.4M19.8 4.2l-1.4 1.4"/><circle cx="12" cy="12" r="4"/>',moon='<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>';

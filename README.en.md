@@ -4,7 +4,7 @@
 
 **🌐 Website:** [**pepe-vazquez.github.io/apps**](https://pepe-vazquez.github.io/apps/?lang=en)
 
-Web apps for learning to solve plane statically determinate structures, prepared for the course **Fundamentos Físicos para la Arquitectura 1** (Physical Foundations of Architecture 1) (ETSA, Universidade da Coruña). They are free and open teaching apps for learning about, analysing and checking structures. They run in the browser with no installation and will be updated periodically. Click an image to open the app.
+Web apps for learning to solve plane statically determinate structures, prepared for the course **Fundamentos Físicos para la Arquitectura 1** (Physical Foundations of Architecture 1) (ETSA, Universidade da Coruña). They are free and open teaching apps for learning, analysis and guided review of the solution of plane structures and plane figures. They run in the browser with no installation and will be updated periodically. Click an image to open the app.
 
 <table>
 <tr>
@@ -22,6 +22,13 @@ Web apps for learning to solve plane statically determinate structures, prepared
 <a href="https://pepe-vazquez.github.io/ejes-principales-inercia/?lang=en"><img src="img/momentos-inercia.png" alt="Moments of inertia"></a><br>
 <img src="img/apps/ejes-principales-inercia.png" width="22" height="22" alt="" align="absmiddle"> <b>3. Moments of inertia</b><br>
 <sub>Centroid, principal axes and Mohr's circle.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://pepe-vazquez.github.io/estructuras-cables/?lang=en"><img src="img/estructuras-cables.png" alt="Cable structures"></a><br>
+<img src="img/apps/estructuras-cables.png" width="22" height="22" alt="" align="absmiddle"> <b>4. Cable structures</b><br>
+<sub>Reactions, cable shape and tensions under point or uniform loads.</sub>
 </td>
 </tr>
 </table>

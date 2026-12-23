@@ -4,7 +4,7 @@
 
 **🌐 Página web:** [**pepe-vazquez.github.io/apps**](https://pepe-vazquez.github.io/apps/)
 
-Aplicaciones web para aprender a resolver estructuras isostáticas planas, preparadas para **Fundamentos Físicos para la Arquitectura 1** (ETSA, Universidade da Coruña). Son aplicaciones docentes, abiertas y gratuitas, orientadas al aprendizaje, análisis y comprobación de estructuras. Funcionan en el navegador sin necesidad de instalación y se irán actualizando de forma periódica. Pulsa una imagen para abrir la aplicación.
+Aplicaciones web para aprender a resolver estructuras isostáticas planas, preparadas para **Fundamentos Físicos para la Arquitectura 1** (ETSA, Universidade da Coruña). Son aplicaciones docentes, abiertas y gratuitas, orientadas al aprendizaje, análisis y revisión guiada de la resolución de estructuras y figuras planas. Funcionan en el navegador sin necesidad de instalación y se irán actualizando de forma periódica. Pulsa una imagen para abrir la aplicación.
 
 <table>
 <tr>
@@ -22,6 +22,13 @@ Aplicaciones web para aprender a resolver estructuras isostáticas planas, prepa
 <a href="https://pepe-vazquez.github.io/ejes-principales-inercia/"><img src="img/momentos-inercia.png" alt="Momentos de inercia"></a><br>
 <img src="img/apps/ejes-principales-inercia.png" width="22" height="22" alt="" align="absmiddle"> <b>3. Momentos de inercia</b><br>
 <sub>Centro de gravedad, ejes principales y círculo de Mohr.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://pepe-vazquez.github.io/estructuras-cables/"><img src="img/estructuras-cables.png" alt="Estructuras de cables"></a><br>
+<img src="img/apps/estructuras-cables.png" width="22" height="22" alt="" align="absmiddle"> <b>4. Estructuras de cables</b><br>
+<sub>Reacciones, forma del cable y tracciones con cargas puntuales o uniformes.</sub>
 </td>
 </tr>
 </table>

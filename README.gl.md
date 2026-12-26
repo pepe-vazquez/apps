@@ -14,21 +14,26 @@ Aplicacións web para aprender a resolver estruturas isostáticas planas, prepar
 <sub>Reaccións, método dos nós e método das seccións.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://pepe-vazquez.github.io/diagramas-esfuerzos-isostaticas/"><img src="img/estructuras-rigidas.png" alt="Vigas, pórticos e estruturas compostas"></a><br>
-<img src="img/apps/diagramas-esfuerzos-isostaticas.png" width="22" height="22" alt="" align="absmiddle"> <b>2. Vigas, pórticos e estruturas compostas</b><br>
+<a href="https://pepe-vazquez.github.io/diagramas-esfuerzos-isostaticas/"><img src="img/estructuras-rigidas.png" alt="Vigas e pórticos"></a><br>
+<img src="img/apps/diagramas-esfuerzos-isostaticas.png" width="22" height="22" alt="" align="absmiddle"> <b>2. Vigas e pórticos</b><br>
 <sub>Reaccións, leis de esforzos e diagramas de N, V e Mf.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://pepe-vazquez.github.io/ejes-principales-inercia/?lang=gl"><img src="img/momentos-inercia.png" alt="Momentos de inercia"></a><br>
-<img src="img/apps/ejes-principales-inercia.png" width="22" height="22" alt="" align="absmiddle"> <b>3. Momentos de inercia</b><br>
-<sub>Centro de gravidade, eixos principais e círculo de Mohr.</sub>
+<a href="https://pepe-vazquez.github.io/estructuras-cables/?lang=gl"><img src="img/estructuras-cables.png" alt="Estruturas de cables"></a><br>
+<img src="img/apps/estructuras-cables.png" width="22" height="22" alt="" align="absmiddle"> <b>3. Estruturas de cables</b><br>
+<sub>Reaccións, forma do cable e traccións con cargas puntuais ou uniformes.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://pepe-vazquez.github.io/estructuras-cables/?lang=gl"><img src="img/estructuras-cables.png" alt="Estruturas de cables"></a><br>
-<img src="img/apps/estructuras-cables.png" width="22" height="22" alt="" align="absmiddle"> <b>4. Estruturas de cables</b><br>
-<sub>Reaccións, forma do cable e traccións con cargas puntuais ou uniformes.</sub>
+<a href="https://pepe-vazquez.github.io/estructuras-compuestas-isostaticas/?lang=gl"><img src="img/estructuras-compuestas.png" alt="Estruturas compostas"></a><br>
+<img src="img/apps/estructuras-compuestas-isostaticas.png" width="22" height="22" alt="" align="absmiddle"> <b>4. Estruturas compostas</b><br>
+<sub>Separación en subestruturas, reaccións paso a paso e diagramas en exercicios resoltos con bielas, cables, celosías e pórticos. Só en castelán.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://pepe-vazquez.github.io/ejes-principales-inercia/?lang=gl"><img src="img/momentos-inercia.png" alt="Momentos de inercia"></a><br>
+<img src="img/apps/ejes-principales-inercia.png" width="22" height="22" alt="" align="absmiddle"> <b>5. Momentos de inercia</b><br>
+<sub>Centro de gravidade, eixos principais e círculo de Mohr.</sub>
 </td>
 </tr>
 </table>

@@ -14,21 +14,26 @@ Web apps for learning to solve plane statically determinate structures, prepared
 <sub>Reactions, method of joints and method of sections.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://pepe-vazquez.github.io/diagramas-esfuerzos-isostaticas/"><img src="img/estructuras-rigidas.png" alt="Beams, frames and compound structures"></a><br>
-<img src="img/apps/diagramas-esfuerzos-isostaticas.png" width="22" height="22" alt="" align="absmiddle"> <b>2. Beams, frames and compound structures</b><br>
+<a href="https://pepe-vazquez.github.io/diagramas-esfuerzos-isostaticas/"><img src="img/estructuras-rigidas.png" alt="Beams and frames"></a><br>
+<img src="img/apps/diagramas-esfuerzos-isostaticas.png" width="22" height="22" alt="" align="absmiddle"> <b>2. Beams and frames</b><br>
 <sub>Reactions, internal force equations and N, V and Mf diagrams.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://pepe-vazquez.github.io/ejes-principales-inercia/?lang=en"><img src="img/momentos-inercia.png" alt="Moments of inertia"></a><br>
-<img src="img/apps/ejes-principales-inercia.png" width="22" height="22" alt="" align="absmiddle"> <b>3. Moments of inertia</b><br>
-<sub>Centroid, principal axes and Mohr's circle.</sub>
+<a href="https://pepe-vazquez.github.io/estructuras-cables/?lang=en"><img src="img/estructuras-cables.png" alt="Cable structures"></a><br>
+<img src="img/apps/estructuras-cables.png" width="22" height="22" alt="" align="absmiddle"> <b>3. Cable structures</b><br>
+<sub>Reactions, cable shape and tensions under point or uniform loads.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://pepe-vazquez.github.io/estructuras-cables/?lang=en"><img src="img/estructuras-cables.png" alt="Cable structures"></a><br>
-<img src="img/apps/estructuras-cables.png" width="22" height="22" alt="" align="absmiddle"> <b>4. Cable structures</b><br>
-<sub>Reactions, cable shape and tensions under point or uniform loads.</sub>
+<a href="https://pepe-vazquez.github.io/estructuras-compuestas-isostaticas/?lang=en"><img src="img/estructuras-compuestas.png" alt="Compound structures"></a><br>
+<img src="img/apps/estructuras-compuestas-isostaticas.png" width="22" height="22" alt="" align="absmiddle"> <b>4. Compound structures</b><br>
+<sub>Separation into substructures, step-by-step reactions and diagrams in solved exercises with links, cables, trusses and frames. In Spanish only.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://pepe-vazquez.github.io/ejes-principales-inercia/?lang=en"><img src="img/momentos-inercia.png" alt="Moments of inertia"></a><br>
+<img src="img/apps/ejes-principales-inercia.png" width="22" height="22" alt="" align="absmiddle"> <b>5. Moments of inertia</b><br>
+<sub>Centroid, principal axes and Mohr's circle.</sub>
 </td>
 </tr>
 </table>

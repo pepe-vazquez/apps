@@ -14,7 +14,7 @@ Web apps for learning to solve plane statically determinate structures, prepared
 <sub>Reactions, method of joints and method of sections.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://pepe-vazquez.github.io/diagramas-esfuerzos-isostaticas/"><img src="img/estructuras-rigidas.png" alt="Beams and frames"></a><br>
+<a href="https://pepe-vazquez.github.io/diagramas-esfuerzos-isostaticas/?lang=en"><img src="img/estructuras-rigidas.png" alt="Beams and frames"></a><br>
 <img src="img/apps/diagramas-esfuerzos-isostaticas.png" width="22" height="22" alt="" align="absmiddle"> <b>2. Beams and frames</b><br>
 <sub>Reactions, internal force equations and N, V and Mf diagrams.</sub>
 </td>
@@ -28,7 +28,7 @@ Web apps for learning to solve plane statically determinate structures, prepared
 <td width="33%" valign="top">
 <a href="https://pepe-vazquez.github.io/estructuras-compuestas-isostaticas/?lang=en"><img src="img/estructuras-compuestas.png" alt="Compound structures"></a><br>
 <img src="img/apps/estructuras-compuestas-isostaticas.png" width="22" height="22" alt="" align="absmiddle"> <b>4. Compound structures</b><br>
-<sub>Separation into substructures, step-by-step reactions and diagrams in solved exercises with links, cables, trusses and frames. In Spanish only.</sub>
+<sub>Separation into substructures, step-by-step reactions and diagrams in solved exercises with links, cables, trusses and frames.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://pepe-vazquez.github.io/ejes-principales-inercia/?lang=en"><img src="img/momentos-inercia.png" alt="Moments of inertia"></a><br>
@@ -38,7 +38,7 @@ Web apps for learning to solve plane statically determinate structures, prepared
 </tr>
 </table>
 
-<sub>Educational innovation group *Design of Architectural Structures*, ETSA, Universidade da Coruña. Results must be checked against the course material. © 2026 Pepe Vázquez-Rodríguez · [Fab Academy](https://fabacademy.org/2025/labs/aindustriosa/students/pepe-vazquez/) · MIT licence.</sub>
+<sub>Educational innovation group *Design of Architectural Structures*, ETSA, Universidade da Coruña. Results must be checked against the course material. Apps by Pepe Vázquez-Rodríguez, with Claude (Anthropic) as lead developer and ChatGPT as supervisor of the work. © 2026 Pepe Vázquez-Rodríguez · [Fab Academy](https://fabacademy.org/2025/labs/aindustriosa/students/pepe-vazquez/) · MIT licence.</sub>
 
 <!--
 To add an app: copy a whole <td>…</td> block and change the link, the image (in img/, 1774 × 845 px), the icon (in img/apps/) and the texts. Do it in all three READMEs.

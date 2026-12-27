@@ -38,7 +38,7 @@ Aplicaciones web para aprender a resolver estructuras isostáticas planas, prepa
 </tr>
 </table>
 
-<sub>Grupo de innovación educativa *Diseño de Estructuras Arquitectónicas*, ETSA, Universidade da Coruña. Los resultados deben revisarse con la documentación de la asignatura. © 2026 Pepe Vázquez-Rodríguez · [Fab Academy](https://fabacademy.org/2025/labs/aindustriosa/students/pepe-vazquez/) · Licencia MIT.</sub>
+<sub>Grupo de innovación educativa *Diseño de Estructuras Arquitectónicas*, ETSA, Universidade da Coruña. Los resultados deben revisarse con la documentación de la asignatura. Aplicaciones realizadas por Pepe Vázquez-Rodríguez, con Claude (Anthropic) como principal desarrollador y ChatGPT como supervisor del trabajo. © 2026 Pepe Vázquez-Rodríguez · [Fab Academy](https://fabacademy.org/2025/labs/aindustriosa/students/pepe-vazquez/) · Licencia MIT.</sub>
 
 <!--
 Para añadir una aplicación: copia un bloque <td>…</td> completo, cambia el enlace, la imagen (en img/, 1774 × 845 px), el icono (en img/apps/) y los textos.

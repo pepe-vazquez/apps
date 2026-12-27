@@ -14,7 +14,7 @@ Aplicacións web para aprender a resolver estruturas isostáticas planas, prepar
 <sub>Reaccións, método dos nós e método das seccións.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://pepe-vazquez.github.io/diagramas-esfuerzos-isostaticas/"><img src="img/estructuras-rigidas.png" alt="Vigas e pórticos"></a><br>
+<a href="https://pepe-vazquez.github.io/diagramas-esfuerzos-isostaticas/?lang=gl"><img src="img/estructuras-rigidas.png" alt="Vigas e pórticos"></a><br>
 <img src="img/apps/diagramas-esfuerzos-isostaticas.png" width="22" height="22" alt="" align="absmiddle"> <b>2. Vigas e pórticos</b><br>
 <sub>Reaccións, leis de esforzos e diagramas de N, V e Mf.</sub>
 </td>
@@ -28,7 +28,7 @@ Aplicacións web para aprender a resolver estruturas isostáticas planas, prepar
 <td width="33%" valign="top">
 <a href="https://pepe-vazquez.github.io/estructuras-compuestas-isostaticas/?lang=gl"><img src="img/estructuras-compuestas.png" alt="Estruturas compostas"></a><br>
 <img src="img/apps/estructuras-compuestas-isostaticas.png" width="22" height="22" alt="" align="absmiddle"> <b>4. Estruturas compostas</b><br>
-<sub>Separación en subestruturas, reaccións paso a paso e diagramas en exercicios resoltos con bielas, cables, celosías e pórticos. Só en castelán.</sub>
+<sub>Separación en subestruturas, reaccións paso a paso e diagramas en exercicios resoltos con bielas, cables, celosías e pórticos.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://pepe-vazquez.github.io/ejes-principales-inercia/?lang=gl"><img src="img/momentos-inercia.png" alt="Momentos de inercia"></a><br>
@@ -38,7 +38,7 @@ Aplicacións web para aprender a resolver estruturas isostáticas planas, prepar
 </tr>
 </table>
 
-<sub>Grupo de innovación educativa *Deseño de Estruturas Arquitectónicas*, ETSA, Universidade da Coruña. Os resultados deben revisarse coa documentación da materia. © 2026 Pepe Vázquez-Rodríguez · [Fab Academy](https://fabacademy.org/2025/labs/aindustriosa/students/pepe-vazquez/) · Licenza MIT.</sub>
+<sub>Grupo de innovación educativa *Deseño de Estruturas Arquitectónicas*, ETSA, Universidade da Coruña. Os resultados deben revisarse coa documentación da materia. Aplicacións realizadas por Pepe Vázquez-Rodríguez, con Claude (Anthropic) como principal desenvolvedor e ChatGPT como supervisor do traballo. © 2026 Pepe Vázquez-Rodríguez · [Fab Academy](https://fabacademy.org/2025/labs/aindustriosa/students/pepe-vazquez/) · Licenza MIT.</sub>
 
 <!--
 Para engadir unha aplicación: copia un bloque <td>…</td> completo, cambia a ligazón, a imaxe (en img/, 1774 × 845 px), a icona (en img/apps/) e os textos. Faino nos tres README.

@@ -4,7 +4,7 @@
 
 **🌐 Página web:** [**pepe-vazquez.github.io/apps**](https://pepe-vazquez.github.io/apps/)
 
-Aplicaciones web para aprender a resolver estructuras, ordenadas por curso y materia (ETSA, Universidade da Coruña). Son aplicaciones docentes, abiertas y gratuitas, orientadas al aprendizaje, análisis y revisión guiada de la resolución de estructuras y figuras planas. Funcionan en el navegador sin necesidad de instalación y se irán actualizando de forma periódica. Pulsa la imagen, el icono o el nombre para abrir la aplicación.
+Aplicaciones web para aprender a resolver sistemas de fuerzas y estructuras, ordenadas por curso y materia (ETSA, Universidade da Coruña). Son aplicaciones docentes, abiertas y gratuitas, orientadas al aprendizaje, análisis y revisión guiada de la resolución de sistemas de fuerzas, estructuras y figuras planas. Funcionan en el navegador sin necesidad de instalación y se irán actualizando de forma periódica. Pulsa la imagen, el icono o el nombre para abrir la aplicación.
 
 <table>
 <thead>
@@ -17,6 +17,11 @@ Aplicaciones web para aprender a resolver estructuras, ordenadas por curso y mat
 <tbody>
 <tr>
 <td width="33%" valign="top">
+<a href="https://pepe-vazquez.github.io/mecanica-vectorial/"><img src="img/mecanica-vectorial.png" alt="Mecánica vectorial"></a><br><br>
+<a href="https://pepe-vazquez.github.io/mecanica-vectorial/"><img src="img/apps/mecanica-vectorial.png" width="32" height="32" alt="" align="absmiddle"></a> <a href="https://pepe-vazquez.github.io/mecanica-vectorial/"><b>Mecánica vectorial</b></a><br><br>
+Componentes de un vector, productos escalar, vectorial y mixto, momento de una fuerza y reducción de sistemas de fuerzas, en el plano y en el espacio. En castellano.
+</td>
+<td width="33%" valign="top">
 <a href="https://pepe-vazquez.github.io/estructuras-articuladas-isostaticas/"><img src="img/estructuras-articuladas.jpg" alt="Estructuras articuladas"></a><br><br>
 <a href="https://pepe-vazquez.github.io/estructuras-articuladas-isostaticas/"><img src="img/apps/estructuras-articuladas-isostaticas.png" width="32" height="32" alt="" align="absmiddle"></a> <a href="https://pepe-vazquez.github.io/estructuras-articuladas-isostaticas/"><b>Estructuras articuladas</b></a><br><br>
 Reacciones, método de los nudos y método de las secciones.
@@ -25,11 +30,6 @@ Reacciones, método de los nudos y método de las secciones.
 <a href="https://pepe-vazquez.github.io/diagramas-esfuerzos-isostaticas/"><img src="img/estructuras-rigidas.png" alt="Vigas y pórticos"></a><br><br>
 <a href="https://pepe-vazquez.github.io/diagramas-esfuerzos-isostaticas/"><img src="img/apps/diagramas-esfuerzos-isostaticas.png" width="32" height="32" alt="" align="absmiddle"></a> <a href="https://pepe-vazquez.github.io/diagramas-esfuerzos-isostaticas/"><b>Vigas y pórticos</b></a><br><br>
 Reacciones, leyes de esfuerzos y diagramas de N, V y Mf.
-</td>
-<td width="33%" valign="top">
-<a href="https://pepe-vazquez.github.io/estructuras-cables/"><img src="img/estructuras-cables.png" alt="Estructuras de cables"></a><br><br>
-<a href="https://pepe-vazquez.github.io/estructuras-cables/"><img src="img/apps/estructuras-cables.png" width="32" height="32" alt="" align="absmiddle"></a> <a href="https://pepe-vazquez.github.io/estructuras-cables/"><b>Estructuras de cables</b></a><br><br>
-Reacciones, forma del cable y tracciones con cargas puntuales o uniformes.
 </td>
 </tr>
 </tbody>
@@ -49,11 +49,16 @@ Reacciones, forma del cable y tracciones con cargas puntuales o uniformes.
 <tr>
 <th width="33%" align="left">🔴 1º · Fundamentos Físicos para la Arquitectura 1</th>
 <th width="33%" align="left">🔴 1º · Fundamentos Físicos para la Arquitectura 1</th>
-<th width="33%" align="left">🟢 3º · Estructuras 2</th>
+<th width="33%" align="left">🔴 1º · Fundamentos Físicos para la Arquitectura 1</th>
 </tr>
 </thead>
 <tbody>
 <tr>
+<td width="33%" valign="top">
+<a href="https://pepe-vazquez.github.io/estructuras-cables/"><img src="img/estructuras-cables.png" alt="Estructuras de cables"></a><br><br>
+<a href="https://pepe-vazquez.github.io/estructuras-cables/"><img src="img/apps/estructuras-cables.png" width="32" height="32" alt="" align="absmiddle"></a> <a href="https://pepe-vazquez.github.io/estructuras-cables/"><b>Estructuras de cables</b></a><br><br>
+Reacciones, forma del cable y tracciones con cargas puntuales o uniformes.
+</td>
 <td width="33%" valign="top">
 <a href="https://pepe-vazquez.github.io/estructuras-compuestas-isostaticas/"><img src="img/estructuras-compuestas.png" alt="Estructuras compuestas"></a><br><br>
 <a href="https://pepe-vazquez.github.io/estructuras-compuestas-isostaticas/"><img src="img/apps/estructuras-compuestas-isostaticas.png" width="32" height="32" alt="" align="absmiddle"></a> <a href="https://pepe-vazquez.github.io/estructuras-compuestas-isostaticas/"><b>Estructuras compuestas</b></a><br><br>
@@ -64,18 +69,43 @@ Separación en subestructuras, reacciones paso a paso y diagramas en ejercicios 
 <a href="https://pepe-vazquez.github.io/ejes-principales-inercia/"><img src="img/apps/ejes-principales-inercia.png" width="32" height="32" alt="" align="absmiddle"></a> <a href="https://pepe-vazquez.github.io/ejes-principales-inercia/"><b>Momentos de inercia</b></a><br><br>
 Centro de gravedad, ejes principales y círculo de Mohr.
 </td>
-<td width="33%" valign="top">
-<a href="https://pepe-vazquez.github.io/e2-matricial/"><img src="img/analisis-matricial.png" alt="Análisis matricial"></a><br><br>
-<a href="https://pepe-vazquez.github.io/e2-matricial/"><img src="img/apps/e2-matricial.png" width="32" height="32" alt="" align="absmiddle"></a> <a href="https://pepe-vazquez.github.io/e2-matricial/"><b>Análisis matricial</b></a><br><br>
-Método de rigidez paso a paso: movimientos, cargas, matrices, resolución y esfuerzos. En castellano.
-</td>
 </tr>
 </tbody>
 <tfoot>
 <tr>
 <td width="33%" valign="top"><sub>Desarrollada por Pepe Vázquez-Rodríguez.</sub></td>
 <td width="33%" valign="top"><sub>Desarrollada por Pepe Vázquez-Rodríguez.</sub></td>
+<td width="33%" valign="top"><sub>Desarrollada por Pepe Vázquez-Rodríguez.</sub></td>
+</tr>
+</tfoot>
+</table>
+
+<br>
+
+<table>
+<thead>
+<tr>
+<th width="33%" align="left">🟢 3º · Estructuras 2</th>
+<th width="33%"></th>
+<th width="33%"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="33%" valign="top">
+<a href="https://pepe-vazquez.github.io/e2-matricial/"><img src="img/analisis-matricial.png" alt="Análisis matricial"></a><br><br>
+<a href="https://pepe-vazquez.github.io/e2-matricial/"><img src="img/apps/e2-matricial.png" width="32" height="32" alt="" align="absmiddle"></a> <a href="https://pepe-vazquez.github.io/e2-matricial/"><b>Análisis matricial</b></a><br><br>
+Método de rigidez paso a paso: movimientos, cargas, matrices, resolución y esfuerzos. En castellano.
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
+</tbody>
+<tfoot>
+<tr>
 <td width="33%" valign="top"><sub>Desarrollada por Félix Suárez Riestra y Pepe Vázquez-Rodríguez.</sub></td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </tfoot>
 </table>
